@@ -1,1 +1,1 @@
-Welcome to the wolfprison portal page wiki in here we will give some detail on the code that is used and split it up and tell you about what it does. You could say its a guide.
+home
